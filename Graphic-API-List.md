@@ -1,26 +1,24 @@
 This is a list only, not a supported list.
 
 ### Desktop Graphic API
-| Date       | API             | Android | iOS | macOS | Windows |
-| ---------- | --------------- | ------- | --- | ----- | ------- |
-| 07-17-1996 | Glide 2         |         |     |       | ✅      |
-| 10-08-1996 | ATI3DCIF        |         |     |       | ✅      |
-| 12-02-1996 | RRedline        |         |     |       | ✅      |
-| 07-01-1997 | MSI             |         |     |       | ✅      |
-| 05-04-1998 | MeTaL           |         |     |       | ✅      |
-| 08-05-1998 | Glide 3         |         |     |       | ✅      |
-| 11-09-2000 | Direct3D 8.0    |         |     |       | ✅      |
-| 12-19-2002 | Direct3D 9.0    |         |     |       | ✅      |
-| 01-30-2007 | Direct3D 9Ex    |         |     |       | ✅      |
-| 01-30-2007 | Direct3D 10.0   |         |     |       | ✅      |
-| 10-24-2007 | Direct3D 10.1   |         |     |       | ✅      |
-| 07-22-2008 | Direct3D 11.0   |         |     |       | ✅      |
-| 09-25-2013 | Mantle          |         |     |       | ✅      |
-| 06-02-2014 | Metal           |         | ✅  | ✅    |         |
-| 09-30-2014 | Direct3D 12.0   |         |     |       | ✅      |
-| 09-30-2014 | Direct3D 11On12 |         |     |       | ✅      |
-| 12-18-2015 | Vulkan          | ✅      | ✅  | ✅    | ✅     |
-| 08-03-2019 | Direct3D 9On12  |         |     |       | ✅      |
+| Date       | API             | Linux | macOS | Windows |
+| ---------- | --------------- | ----- | ----- | ------- |
+| 07-17-1996 | Glide 2         | ✅    | ✅    | ✅      |
+| 10-08-1996 | ATI3DCIF        |       |       | ✅      |
+| 12-02-1996 | RRedline        |       |       | ✅      |
+| 07-01-1997 | MSI             |       |       | ✅      |
+| 05-04-1998 | MeTaL           |       |       | ✅      |
+| 08-05-1998 | Glide 3         | ✅    | ✅    | ✅      |
+| 11-09-2000 | Direct3D 8.0    |       |       | ✅      |
+| 12-19-2002 | Direct3D 9.0    |       |       | ✅      |
+| 01-30-2007 | Direct3D 9Ex    |       |       | ✅      |
+| 01-30-2007 | Direct3D 10.0   |       |       | ✅      |
+| 10-24-2007 | Direct3D 10.1   |       |       | ✅      |
+| 07-22-2008 | Direct3D 11.0   |       |       | ✅      |
+| 09-25-2013 | Mantle          |       |       | ✅      |
+| 09-30-2014 | Direct3D 12.0   |       |       | ✅      |
+| 09-30-2014 | Direct3D 11On12 |       |       | ✅      |
+| 08-03-2019 | Direct3D 9On12  |       |       | ✅      |
 
 ### Mobile Graphic API
 | Date       | API             | Android | iOS  | macOS | Windows |
