@@ -1,4 +1,4 @@
-This is a list only, not supported list.
+This is a list only, not a supported list.
 
 ### Desktop Graphic API
 | Date       | API             | Android | iOS | macOS | Windows |
