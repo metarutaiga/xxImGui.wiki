@@ -20,7 +20,7 @@ This is a list only, not a supported list.
 | 07-09-2004 | Direct3D 9.0c   |       |       | ✅      |
 | 12-01-2005 | Direct3D 10.0   |       |       | ✅      |
 | 01-30-2007 | Direct3D 9Ex    |       |       | ✅      |
-| 10-24-2007 | Direct3D 10.1   |       |       | ✅      |
+| 07-02-2007 | Direct3D 10.1   |       |       | ✅      |
 | 07-22-2008 | Direct3D 11.0   |       |       | ✅      |
 | 09-25-2013 | Mantle          |       |       | ✅      |
 | 09-30-2014 | Direct3D 12.0   |       |       | ✅      |
