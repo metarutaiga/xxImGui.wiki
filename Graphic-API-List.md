@@ -11,7 +11,7 @@ This is a list only, not a supported list.
 | 08-05-1998 | Glide 3         | ✅    | ✅    | ✅      |
 | 11-09-2000 | Direct3D 8.0    |       |       | ✅      |
 | 12-19-2002 | Direct3D 9.0    |       |       | ✅      |
-| 09-12-2006 | Direct3D 10.0   |       |       | ✅      |
+| 12-01-2005 | Direct3D 10.0   |       |       | ✅      |
 | 01-30-2007 | Direct3D 9Ex    |       |       | ✅      |
 | 10-24-2007 | Direct3D 10.1   |       |       | ✅      |
 | 07-22-2008 | Direct3D 11.0   |       |       | ✅      |
