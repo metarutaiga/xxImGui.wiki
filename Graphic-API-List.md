@@ -7,6 +7,7 @@ This is a list only, not a supported list.
 | 07-17-1996 | Glide 2         | ✅    | ✅    | ✅      |
 | 08-28-1996 | Direct3D 3.0    |       |       | ✅      |
 | 10-08-1996 | ATI3DCIF        |       |       | ✅      |
+| 11-18-1996 | Kamui           |       |       | ✅      |
 | 12-02-1996 | RRedline        |       |       | ✅      |
 | 07-01-1997 | MSI             |       |       | ✅      |
 | 07-14-1997 | Direct3D 5.0    |       |       | ✅      |
@@ -44,7 +45,9 @@ This is a list only, not a supported list.
 ### Console Graphic API
 | Date       | API             | Platform         |
 | ---------- | --------------- | ---------------- |
+| 11-27-1998 | Ninja           | Dreamcast        |
 | 09-14-2001 | GX              | GameCube / Wii   |
+| 11-15-2001 | Direct3D 8.0    | Xbox             |
 | 11-22-2005 | Direct3D 9.X    | Xbox 360         |
 | 11-11-2006 | GCM             | PlayStation 3    |
 | 11-17-2011 | GXM             | PlayStation Vita |
