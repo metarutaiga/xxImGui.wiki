@@ -43,15 +43,20 @@ This is a list only, not a supported list.
 | 06-03-2019 | Metal 3         |         |      | ✅    |         |
 
 ### Console Graphic API
-| Date       | API             | Platform         |
-| ---------- | --------------- | ---------------- |
-| 11-27-1998 | Kamui / Ninja   | Dreamcast        |
-| 09-14-2001 | GX              | GameCube / Wii   |
-| 11-15-2001 | Direct3D 8.0    | Xbox             |
-| 11-22-2005 | Direct3D 9.X    | Xbox 360         |
-| 11-11-2006 | GCM             | PlayStation 3    |
-| 11-17-2011 | GXM             | PlayStation Vita |
-| 11-18-2012 | GX2             | Wii U            |
-| 11-15-2013 | GNM / GNMX      | PlayStation 4    |
-| 11-22-2013 | Direct3D 11.X   | Xbox One         |
-| 03-03-2017 | NVN             | Switch           |
+| Date       | API             | Platform             |
+| ---------- | --------------- | -------------------- |
+| 11-22-1994 | SGL             | Saturn               |
+| 12-03-1994 | GS / GPU        | PlayStation          |
+| 06-23-1996 | RSP             | Nintendo 64          |
+| 11-27-1998 | Kamui / Ninja   | Dreamcast            |
+| 03-04-2000 | GS / GP         | PlayStation 2        |
+| 09-14-2001 | GX              | GameCube / Wii       |
+| 11-15-2001 | Direct3D 8.0    | Xbox                 |
+| 12-12-2004 | GU              | PlayStation Portable |
+| 11-22-2005 | Direct3D 9.X    | Xbox 360             |
+| 11-11-2006 | GCM             | PlayStation 3        |
+| 11-17-2011 | GXM             | PlayStation Vita     |
+| 11-18-2012 | GX2             | Wii U                |
+| 11-15-2013 | GNM / GNMX      | PlayStation 4        |
+| 11-22-2013 | Direct3D 11.X   | Xbox One             |
+| 03-03-2017 | NVN             | Switch               |
