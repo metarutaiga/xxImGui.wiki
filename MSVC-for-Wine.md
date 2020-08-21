@@ -1,4 +1,4 @@
-| Version.    | Support |
+| Version     | Support |
 | ----------- | ------- |
 | 14.00.24245 | Success |
 | 14.11.25503 | Success |
