@@ -11,11 +11,11 @@
 
 # macOS
 1. Install XQuartz
-* https://www.xquartz.org/releases/index.html
-2. Install Wine-Staging
-* https://dl.winehq.org/wine-builds/macosx/download.html
-* nano .profile
-* export PATH="/Applications/Wine Staging.app/Contents/Resources/wine/bin:$PATH"
-3. Install winetricks
-* brew install winetricks
-* WINE=wine64 winetricks vcrun2015
+   * https://www.xquartz.org/releases/index.html
+1. Install Wine-Staging
+   * https://dl.winehq.org/wine-builds/macosx/download.html<br>
+   * nano .profile<br>
+   * export PATH="/Applications/Wine Staging.app/Contents/Resources/wine/bin:$PATH"
+2. Install winetricks
+   * brew install winetricks<br>
+   * WINE=wine64 winetricks vcrun2015
