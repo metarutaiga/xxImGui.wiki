@@ -11,13 +11,16 @@
 
 # macOS
 1. Install XQuartz
-   * https://www.xquartz.org/releases/index.html
+   * brew cask install XQuartz
+      * https://www.xquartz.org/releases/index.html
 2. Install Wine-Staging
-   * https://dl.winehq.org/wine-builds/macosx/download.html<br>
-   * nano .profile<br>
-   * export PATH="/Applications/Wine Staging.app/Contents/Resources/wine/bin:$PATH"
+   * brew tap homebrew/cask-versions
+   * brew cask install wine-staging
+      * https://dl.winehq.org/wine-builds/macosx/download.html
+      * nano .profile
+      * export PATH="/Applications/Wine Staging.app/Contents/Resources/wine/bin:$PATH"
 3. Install winetricks
-   * brew install winetricks<br>
+   * brew install winetricks
    * WINE=wine64 winetricks vcrun2015
 4. Install Visual C++ 2019 + Windows SDK 10
    * https://drive.google.com/file/d/1CwP6Q-KXbEofCwA2h3MD3G9WzXV5hjtP
